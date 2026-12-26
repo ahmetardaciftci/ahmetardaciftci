@@ -15,3 +15,4 @@ Bu GitHub hesabı, üniversite hayatımla birlikte başlattığım ilk yazılım
 
 ## İletişim
 [GitHub](https://github.com/ahmetardaciftci)
+[LinkedIn](https://www.linkedin.com/in/ahmet-arda-%C3%A7ift%C3%A7i-5179a6458/)
