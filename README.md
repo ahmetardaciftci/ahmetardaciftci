@@ -14,4 +14,4 @@ Bu GitHub hesabı, üniversite hayatımla birlikte başlattığım ilk yazılım
 - Dönem boyunca her gün en az 1 küçük commit atarak süreklilik kazanmak.
 
 ## İletişim
-GitHub: https://github.com/ahmetardaciftci
+[GitHub](https://github.com/ahmetardaciftci)
