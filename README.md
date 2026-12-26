@@ -1,16 +1,14 @@
-## Hi there 👋
+# Ahmet Arda Çiftçi
 
-<!--
-**ahmetardaciftci/ahmetardaciftci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bursa Uludağ Üniversitesi **Bilgisayar Mühendisliği** 1. sınıf öğrencisiyim.
 
-Here are some ideas to get you started:
+Bu GitHub hesabı, üniversite hayatımla birlikte başlattığım ilk yazılım ve versiyon kontrolü arşivimdir. Temel algoritma mantığı, ders pratikleri ve düzenli çalışma alışkanlığı üzerine ilerliyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Şu An Neler Yapıyorum?
+- Git ve GitHub kullanımını sıfırdan öğreniyorum.
+- Bilgisayar ve Algoritmaya Giriş pratiklerimi düzenli olarak depoluyorum.
+- Matematik 1, Fizik 1 ve Genel Kimya 1 çalışma notlarımı/özetlerimi düzenli tutuyorum.
+
+## Hedefim
+- Depolarımı kısa ve anlaşılır `README.md` dosyalarıyla güncel tutmak.
+- Dönem boyunca her gün en az 1 küçük commit atarak süreklilik kazanmak.
