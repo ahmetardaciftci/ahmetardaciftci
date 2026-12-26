@@ -7,7 +7,7 @@ Bu GitHub hesabı, üniversite hayatımla birlikte başlattığım ilk yazılım
 ## Şu An Neler Yapıyorum?
 - Git ve GitHub kullanımını sıfırdan öğreniyorum.
 - Bilgisayar ve Algoritmaya Giriş pratiklerimi düzenli olarak depoluyorum.
-- Matematik 1, Fizik 1 ve Genel Kimya 1 çalışma notlarımı/özetlerimi düzenli tutuyorum.
+- Bilgisayar Sistemleri Ve Algoritmaya Giriş, Matematik 1, Fizik 1 ve Genel Kimya 1 çalışma notlarımı/özetlerimi düzenli tutuyorum.
 
 ## Hedefim
 - Depolarımı kısa ve anlaşılır `README.md` dosyalarıyla güncel tutmak.
